@@ -1,0 +1,274 @@
+*{
+    margin: 0;
+    font-family: Arial;
+    border: border-box;
+}
+
+.navbar{
+    height: 60px;
+    background-color: #0f1111;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+}
+
+
+.nav-logo{
+    height: 50px;
+    width: 180px;
+}
+
+.logo{
+    background-image: url(Amazon-Logo-White-PNG-Image.png);
+    height: 50px;
+    width: 180px;
+    background-size: cover;
+}
+.border{
+ border: 1px solid transparent;
+}
+
+.border:hover{
+    border: 1px solid white;
+}
+
+/* box2 */
+
+.add-first{
+    color: #cccccc;
+    font-size: 0.85rem;
+    margin-left: 15px
+}
+
+.add-second{
+    font-size: 1rem;
+    margin-left: 3px;
+}
+
+.add-icon{
+    display: flex;
+    align-items: center;
+}
+
+/**box3 **/
+
+.nav-search{
+    display: flex;
+    width: 620px;
+    height: 40px;
+    border-radius: 4px;
+    background-color: rgb(255, 140, 0);
+    justify-content: space-evenly;
+}
+
+.nav-search:hover{
+    border: 2px solid orange;
+}
+
+.search-select{
+    background-color: #f3f3f3;
+    width: 50px;
+    text-align: center;
+    border-top-left-radius: 4px;
+    border-bottom-left-radius: 4px;
+    border: none;
+}
+
+.search-input{
+    width: 100%;
+    font-size: 1rem;
+    border: none;
+}
+
+.search-icon{
+    width: 45px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #0f1111;
+}
+
+.bton1{
+    border: none;
+    background-color: rgb(255, 140, 0) ;
+}
+
+/**box 4**/
+
+span{
+    font-size: 0.7rem;
+}
+
+.nav-lists{
+    font-size: 0.85rem;
+    font-weight: 700;
+}
+
+/*******/
+
+.pannel{
+    
+    height: 40px;
+    background-color: #001a29bb;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+}
+
+.pannel-ops p {
+    display: inline;
+    margin-left: 15px;
+}
+
+.pannel-ops{
+    font-size: 0.85rem;
+}
+
+.pannel a{
+    text-decoration: none;
+    color: #f3f3f3;
+}
+
+
+/******/
+
+.hero-sec{
+    background-image:url(Mega_home_sale_BAU_PC_-_Trendy_showpieces._CB776559147_.jpg) ;
+    height: 300px;
+    background-size: cover;
+}
+
+/*****shoping****/
+
+
+.shop-section{
+    background-color: #e1dede;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-evenly;
+}
+
+.box{
+    height: 410px;
+    width: 23%;
+    background-color: white;
+    padding: 20px 0px 15px;
+    margin-top: 20px;
+    margin-left: 10px;
+}
+
+.box-img{
+    height: 295px;
+    background-size: cover;
+    /* background-repeat: no-repeat; */
+    margin-top: 1rem;
+    margin-bottom: 1rem;
+}
+
+.box-content{
+    margin-left: 10px;
+    margin-right: 10px;
+}
+
+.bike-section{
+    /* display: flex; */
+    height: 280px;
+    width: 100%;
+    background-color: white;
+    margin-top: 20px;
+    margin-left: 20px;
+    margin-right: 20px;
+    padding: 20px 0px 15px;
+}
+.img1{
+    display: flex;
+    height: 200px;
+    width: 100%
+}
+.bike-img{
+    display: flex;
+    background-size: cover;
+}
+
+a{
+    text-decoration: none;
+    /* color: rgb(22, 18, 215); */
+}
+
+/*****/
+
+
+.footer{
+    margin-top: 15px;
+}
+
+.foot-pannel1{
+    background-color: #37475a;
+    color: white;
+    height: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 0.85rem;
+}
+
+
+.foot-pannel2{
+    background-color: #222f3d;
+    color: white;
+    height: 310px;
+    display: flex;
+    justify-content: space-evenly;
+    
+}
+
+ul{
+    margin-top: 20px;
+}
+
+ul a{
+    display: block;
+    font-size: 0.85rem;
+    margin-top: 10px;
+    color: #dddddd;
+}
+
+.foot-pannel3{
+    background-color: #222f3d;
+    color: white;
+    /* border-top: 2px solid white; */
+    height: 70px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.loogo{
+    background-image: url(Amazon-Logo-White-PNG-Image.png);
+    height: 50px;
+    width: 180px;
+    background-size: cover;
+}
+
+.foot-pannel4{
+    background-color: #191d21;
+    color: white;
+    height: 70px;
+    font-size: 0.8rem;
+    text-align: center;
+    text-decoration: none;
+    color: #e1dede;
+}
+.pannel-pages{
+    padding-top: 20px;
+}
+
+.copyright{
+    padding-top: 9px;
+}
+
+.foot-pannel4 a{
+    color:#e1dede ;
+}
